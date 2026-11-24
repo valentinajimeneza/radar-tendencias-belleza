@@ -1,0 +1,7 @@
+.venv
+_trabajo
+_trabajo_*
+__pycache__
+*.bat
+subir_a_huggingface
+subir_a_github
