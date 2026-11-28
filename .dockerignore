@@ -5,3 +5,10 @@ __pycache__
 *.bat
 subir_a_huggingface
 subir_a_github
+# Materiales del comité: no entran a la imagen de la app
+1_recoleccion
+2_tabla_de_modelado
+3_modelado
+4_cuadernos
+5_informe
+*.md

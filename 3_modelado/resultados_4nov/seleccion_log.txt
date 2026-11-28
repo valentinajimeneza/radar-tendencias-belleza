@@ -1,0 +1,52 @@
+Aprender/validar: 2746 videos, 140 tendencias, 270 creadoras
+  Logística                      40 ensayos  mejor 0.339  mediana 0.315  (6s)
+  Logística con curvas           60 ensayos  mejor 0.550  mediana 0.510  (22s)
+  Árbol de decisión              40 ensayos  mejor 0.366  mediana 0.321  (23s)
+  Bosque aleatorio               80 ensayos  mejor 0.560  mediana 0.543  (239s)
+  Árboles extremos               80 ensayos  mejor 0.515  mediana 0.491  (438s)
+  Gradient boosting (sklearn)   100 ensayos  mejor 0.565  mediana 0.540  (884s)
+  LightGBM                      200 ensayos  mejor 0.583  mediana 0.565  (968s)
+  XGBoost                       200 ensayos  mejor 0.564  mediana 0.531  (997s)
+  Vecinos                        40 ensayos  mejor 0.360  mediana 0.309  (999s)
+  SVM                            40 ensayos  mejor 0.402  mediana 0.362  (1017s)
+  Red neuronal                   60 ensayos  mejor 0.441  mediana 0.382  (1568s)
+  Bayes ingenuo                   2 ensayos  mejor 0.184  mediana 0.184  (1569s)
+
+Mejor de cada familia (re-calificado con semillas nuevas):
+                    familia  ensayos  ap_mejor_busqueda  ap_reeval  conjunto
+                   LightGBM      200              0.583      0.543 contenido
+           Bosque aleatorio       80              0.560      0.531 contenido
+Gradient boosting (sklearn)      100              0.565      0.524 contenido
+                    XGBoost      200              0.564      0.519   creador
+       Logística con curvas       60              0.550      0.501 contenido
+           Árboles extremos       80              0.515      0.486 contenido
+               Red neuronal       60              0.441      0.401 contenido
+                        SVM       40              0.402      0.389 contenido
+          Árbol de decisión       40              0.366      0.370 contenido
+                    Vecinos       40              0.360      0.335 contenido
+                  Logística       40              0.339      0.291 contenido
+              Bayes ingenuo        2              0.184      0.175   creador
+
+Mejores comites (predicciones fuera de muestra):
+                                                                                   nombre  ap_oof
+        LightGBM + Gradient boosting (sklearn) + Logística con curvas + Árbol de decisión   0.551
+Bosque aleatorio + Gradient boosting (sklearn) + Logística con curvas + Árbol de decisión   0.550
+             Gradient boosting (sklearn) + Logística con curvas + SVM + Árbol de decisión   0.550
+                                LightGBM + Logística con curvas + SVM + Árbol de decisión   0.549
+                   LightGBM + Bosque aleatorio + Logística con curvas + Árbol de decisión   0.548
+    Gradient boosting (sklearn) + Logística con curvas + Red neuronal + Árbol de decisión   0.548
+Gradient boosting (sklearn) + Logística con curvas + Árboles extremos + Árbol de decisión   0.547
+                   Gradient boosting (sklearn) + Logística con curvas + Árbol de decisión   0.546
+  confirmación Comité: LightGBM + Gradient boosting (sklearn) + Logística con curvas + Árbol de decisión 0.586
+  confirmación Comité: Bosque aleatorio + Gradient boosting (sklearn) + Logística con curvas + Árbol de decisión 0.579
+  confirmación Comité: Gradient boosting (sklearn) + Logística con curvas + SVM + Árbol de decisión 0.575
+  confirmación Comité: LightGBM + Logística con curvas + SVM + Árbol de decisión      0.578
+  confirmación Comité: LightGBM + Bosque aleatorio + Logística con curvas + Árbol de decisión 0.583
+  confirmación Comité: Gradient boosting (sklearn) + Logística con curvas + Red neuronal + Árbol de decisión 0.577
+  confirmación Solo: LightGBM                                                         0.563
+  confirmación Solo: Bosque aleatorio                                                 0.538
+  confirmación Solo: Gradient boosting (sklearn)                                      0.537
+  confirmación Solo: XGBoost                                                          0.516
+  confirmación Comité del 17-oct (re-entrenado)                                       0.558
+
+DECISION REGISTRADA: Comité: LightGBM + Gradient boosting (sklearn) + Logística con curvas + Árbol de decisión | AP confirmación 0.586 (comité 17-oct 0.558) | 35.0 min

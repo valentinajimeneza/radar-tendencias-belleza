@@ -1,0 +1,506 @@
+{
+ "tendencia_prueba": {
+  "comite": {
+   "ap": 0.54,
+   "lo": 0.348,
+   "hi": 0.728
+  },
+  "regla": {
+   "ap": 0.116,
+   "lo": 0.062,
+   "hi": 0.223,
+   "dif_vs_comite": 0.424,
+   "dif_lo": 0.27,
+   "dif_hi": 0.554,
+   "pct_positiva": 100.0
+  },
+  "logistica": {
+   "ap": 0.289,
+   "lo": 0.172,
+   "hi": 0.443,
+   "dif_vs_comite": 0.251,
+   "dif_lo": 0.106,
+   "dif_hi": 0.4,
+   "pct_positiva": 99.7
+  },
+  "historial": {
+   "ap": 0.428,
+   "lo": 0.229,
+   "hi": 0.593,
+   "dif_vs_comite": 0.112,
+   "dif_lo": -0.052,
+   "dif_hi": 0.332,
+   "pct_positiva": 86.4
+  }
+ },
+ "tendencia_lista": {
+  "comite": {
+   "k": 217,
+   "en_lista": 56,
+   "top10": 9,
+   "acierto": 25.8
+  },
+  "regla": {
+   "k": 217,
+   "en_lista": 29,
+   "top10": 2,
+   "acierto": 13.4
+  },
+  "logistica": {
+   "k": 217,
+   "en_lista": 48,
+   "top10": 4,
+   "acierto": 22.1
+  },
+  "historial": {
+   "k": 217,
+   "en_lista": 41,
+   "top10": 9,
+   "acierto": 18.9
+  }
+ },
+ "disparo_prueba": {
+  "comite": {
+   "ap": 0.664,
+   "lo": 0.597,
+   "hi": 0.732
+  },
+  "regla": {
+   "ap": 0.545,
+   "lo": 0.464,
+   "hi": 0.628,
+   "dif_vs_comite": 0.12,
+   "dif_lo": 0.041,
+   "dif_hi": 0.191,
+   "pct_positiva": 99.4
+  },
+  "logistica": {
+   "ap": 0.609,
+   "lo": 0.558,
+   "hi": 0.672,
+   "dif_vs_comite": 0.055,
+   "dif_lo": 0.016,
+   "dif_hi": 0.085,
+   "pct_positiva": 98.6
+  },
+  "historial": {
+   "ap": 0.39,
+   "lo": 0.303,
+   "hi": 0.499,
+   "dif_vs_comite": 0.275,
+   "dif_lo": 0.169,
+   "dif_hi": 0.362,
+   "pct_positiva": 100.0
+  }
+ },
+ "disparo_lista": {
+  "comite": {
+   "k": 223,
+   "en_lista": 127,
+   "top10": 9,
+   "acierto": 57.0
+  },
+  "regla": {
+   "k": 223,
+   "en_lista": 111,
+   "top10": 9,
+   "acierto": 49.8
+  },
+  "logistica": {
+   "k": 223,
+   "en_lista": 121,
+   "top10": 10,
+   "acierto": 54.3
+  },
+  "historial": {
+   "k": 223,
+   "en_lista": 88,
+   "top10": 6,
+   "acierto": 39.5
+  }
+ },
+ "tienda": {
+  "tendencias": 16,
+  "nombre": "Creadora 55"
+ },
+ "cabello": {
+  "tendencias_cabello": 41,
+  "de_la_tienda": 15,
+  "temas_ejemplo": {
+   "Cabello": 29,
+   "Cuidado de la piel": 6,
+   "Cabello, Producto o marca": 5,
+   "Cuidado de la piel, Producto o marca": 4,
+   "Maquillaje, Cuidado de la piel, Cabello, Producto o marca": 3,
+   "Producto o marca": 3,
+   "Maquillaje": 3,
+   "Maquillaje, Producto o marca": 2
+  },
+  "ap_cabello": 0.825,
+  "ap_cabello_sin_tienda": 0.83,
+  "tend_cabello_sin_tienda": 26
+ },
+ "revision_amplia": {
+  "examen_n": 2213,
+  "lista_k": 221,
+  "aprender_n": 2823,
+  "aprender_pos": 205,
+  "tendencias_estimadas": 182.8,
+  "estratos": [
+   {
+    "estrato": "DUDA",
+    "N": 62,
+    "revisados": 62,
+    "SI": 49,
+    "DUDA": 3,
+    "tasa_SI": 0.831,
+    "peso": 1.0,
+    "tendencias_estimadas": 51.5
+   },
+   {
+    "estrato": "NO ALTA",
+    "N": 122,
+    "revisados": 20,
+    "SI": 2,
+    "DUDA": 5,
+    "tasa_SI": 0.133,
+    "peso": 6.1,
+    "tendencias_estimadas": 16.2
+   },
+   {
+    "estrato": "NO MEDIA",
+    "N": 98,
+    "revisados": 40,
+    "SI": 27,
+    "DUDA": 1,
+    "tasa_SI": 0.692,
+    "peso": 2.45,
+    "tendencias_estimadas": 67.8
+   },
+   {
+    "estrato": "SI",
+    "N": 62,
+    "revisados": 62,
+    "SI": 51,
+    "DUDA": 7,
+    "tasa_SI": 0.927,
+    "peso": 1.0,
+    "tendencias_estimadas": 57.5
+   }
+  ],
+  "no_guia_n": 1885,
+  "comite": {
+   "tp": 97.1,
+   "precision": 44.0,
+   "recall": 53.1,
+   "f1": 0.48
+  },
+  "historial": {
+   "tp": 81.6,
+   "precision": 36.9,
+   "recall": 44.6,
+   "f1": 0.4
+  },
+  "regla": {
+   "tp": 91.7,
+   "precision": 41.5,
+   "recall": 50.2,
+   "f1": 0.45
+  },
+  "ap": {
+   "comite": {
+    "ap": 0.519,
+    "lo": 0.41,
+    "hi": 0.633
+   },
+   "historial": {
+    "ap": 0.41,
+    "lo": 0.31,
+    "hi": 0.525,
+    "dif_vs_comite": 0.109,
+    "dif_lo": 0.009,
+    "dif_hi": 0.214,
+    "pct_positiva": 96.5
+   },
+   "regla": {
+    "ap": 0.415,
+    "lo": 0.302,
+    "hi": 0.565,
+    "dif_vs_comite": 0.105,
+    "dif_lo": -0.031,
+    "dif_hi": 0.221,
+    "pct_positiva": 89.9
+   }
+  }
+ },
+ "revision_estricta": {
+  "examen_n": 2213,
+  "lista_k": 221,
+  "aprender_n": 2823,
+  "aprender_pos": 62,
+  "tendencias_estimadas": 34.0,
+  "estratos": [
+   {
+    "estrato": "DUDA",
+    "N": 62,
+    "revisados": 62,
+    "SI": 8,
+    "DUDA": 3,
+    "tasa_SI": 0.136,
+    "peso": 1.0,
+    "tendencias_estimadas": 8.4
+   },
+   {
+    "estrato": "NO ALTA",
+    "N": 122,
+    "revisados": 20,
+    "SI": 0,
+    "DUDA": 5,
+    "tasa_SI": 0.0,
+    "peso": 6.1,
+    "tendencias_estimadas": 0.0
+   },
+   {
+    "estrato": "NO MEDIA",
+    "N": 98,
+    "revisados": 40,
+    "SI": 2,
+    "DUDA": 1,
+    "tasa_SI": 0.051,
+    "peso": 2.45,
+    "tendencias_estimadas": 5.0
+   },
+   {
+    "estrato": "SI",
+    "N": 62,
+    "revisados": 62,
+    "SI": 21,
+    "DUDA": 7,
+    "tasa_SI": 0.382,
+    "peso": 1.0,
+    "tendencias_estimadas": 23.7
+   }
+  ],
+  "no_guia_n": 1885,
+  "comite": {
+   "tp": 22.4,
+   "precision": 10.1,
+   "recall": 66.0,
+   "f1": 0.18
+  },
+  "historial": {
+   "tp": 14.8,
+   "precision": 6.7,
+   "recall": 43.6,
+   "f1": 0.12
+  },
+  "regla": {
+   "tp": 10.2,
+   "precision": 4.6,
+   "recall": 30.0,
+   "f1": 0.08
+  },
+  "ap": {
+   "comite": {
+    "ap": 0.226,
+    "lo": 0.137,
+    "hi": 0.336
+   },
+   "historial": {
+    "ap": 0.112,
+    "lo": 0.054,
+    "hi": 0.243,
+    "dif_vs_comite": 0.114,
+    "dif_lo": -0.035,
+    "dif_hi": 0.218,
+    "pct_positiva": 90.1
+   },
+   "regla": {
+    "ap": 0.057,
+    "lo": 0.029,
+    "hi": 0.16,
+    "dif_vs_comite": 0.168,
+    "dif_lo": 0.051,
+    "dif_hi": 0.269,
+    "pct_positiva": 98.6
+   }
+  }
+ },
+ "revision_conteos": {
+  "bloque1": {
+   "SI": 129,
+   "NO": 39,
+   "DUDA": 16
+  },
+  "bloque2": {
+   "SI": 205,
+   "NO": 72,
+   "DUDA": 22
+  },
+  "bloque1_n": 184,
+  "bloque2_n": 299
+ },
+ "comentarios_24h": {
+  "pct": {
+   "0": 50.6,
+   "1 a 4": 25.6,
+   "5 a 19": 14.3,
+   "20 o más": 9.6
+  },
+  "mediana": 0.0,
+  "por_mil_vistas_mediana": 0.0,
+  "por_mil_vistas_mediana_con_coment": 0.97,
+  "pct_cero_tendencias": 11.4,
+  "pct_cero_disparo": 28.4
+ },
+ "exploratorio": {
+  "creadoras": 346,
+  "videos": 5074,
+  "v14_mediana_creadora_min": 4.0,
+  "v14_mediana_creadora_max": 1868556.721784777,
+  "pct_videos_top10pct_creadoras": 52.0,
+  "pct_videos_top20_creadoras": 41.3,
+  "creadoras_1_video": 63,
+  "videos_max": 255,
+  "mult_ge3": 16.9,
+  "mult_ge5": 10.1,
+  "mult_mediana": 1.02,
+  "pct_tend_top_creadoras": null,
+  "tend_top5_creadoras": 85,
+  "tend_total": 202,
+  "creadoras_con_tend": 54,
+  "mediana_de_medianas": 1214.2084375
+ },
+ "alcance_tend_prueba": {
+  "n": 62,
+  "mediana": {
+   "6": 0.085,
+   "12": 0.175,
+   "24": 0.332,
+   "48": 0.585,
+   "72": 0.692,
+   "168": 0.91,
+   "336": 1.0
+  },
+  "q25": {
+   "6": 0.043,
+   "12": 0.105,
+   "24": 0.224,
+   "48": 0.392,
+   "72": 0.512,
+   "168": 0.826,
+   "336": 1.0
+  },
+  "q75": {
+   "6": 0.149,
+   "12": 0.277,
+   "24": 0.457,
+   "48": 0.691,
+   "72": 0.854,
+   "168": 0.972,
+   "336": 1.0
+  },
+  "n_validos": {
+   "6": 62,
+   "12": 62,
+   "24": 62,
+   "48": 62,
+   "72": 62,
+   "168": 62,
+   "336": 62
+  }
+ },
+ "alcance_tend_todas": {
+  "n": 202,
+  "mediana": {
+   "6": 0.072,
+   "12": 0.133,
+   "24": 0.281,
+   "48": 0.539,
+   "72": 0.698,
+   "168": 0.936,
+   "336": 1.0
+  },
+  "q25": {
+   "6": 0.032,
+   "12": 0.068,
+   "24": 0.165,
+   "48": 0.347,
+   "72": 0.491,
+   "168": 0.855,
+   "336": 1.0
+  },
+  "q75": {
+   "6": 0.132,
+   "12": 0.249,
+   "24": 0.431,
+   "48": 0.699,
+   "72": 0.864,
+   "168": 0.977,
+   "336": 1.0
+  },
+  "n_validos": {
+   "6": 202,
+   "12": 202,
+   "24": 202,
+   "48": 202,
+   "72": 202,
+   "168": 202,
+   "336": 202
+  }
+ },
+ "alcance_disp_todas": {
+  "n": 450,
+  "mediana": {
+   "6": 0.077,
+   "12": 0.166,
+   "24": 0.325,
+   "48": 0.587,
+   "72": 0.771,
+   "168": 0.964,
+   "336": 1.0
+  },
+  "q25": {
+   "6": 0.031,
+   "12": 0.064,
+   "24": 0.163,
+   "48": 0.348,
+   "72": 0.496,
+   "168": 0.854,
+   "336": 1.0
+  },
+  "q75": {
+   "6": 0.198,
+   "12": 0.385,
+   "24": 0.628,
+   "48": 0.861,
+   "72": 0.948,
+   "168": 0.995,
+   "336": 1.0
+  },
+  "n_validos": {
+   "6": 450,
+   "12": 450,
+   "24": 450,
+   "48": 450,
+   "72": 450,
+   "168": 450,
+   "336": 450
+  }
+ },
+ "ejemplo": {
+  "video_id": "G9ctoN2LPfs",
+  "lecturas": 19,
+  "v24": 835108.9423333333,
+  "v336": 2487781.0,
+  "multiplo": 17.02609160443613,
+  "ref": 29454.95001477504,
+  "comentarios_24h": 60,
+  "comentarios_total": 111
+ },
+ "cuota_dia": {
+  "mediana": 6498.0,
+  "max": 7922.0,
+  "dias": 69
+ }
+}

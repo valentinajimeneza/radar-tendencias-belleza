@@ -1,0 +1,782 @@
+nombre,n,ap_oof
+LightGBM + Gradient boosting (sklearn) + Logística con curvas + Árbol de decisión,4,0.5507931107845755
+Bosque aleatorio + Gradient boosting (sklearn) + Logística con curvas + Árbol de decisión,4,0.5500194580472672
+Gradient boosting (sklearn) + Logística con curvas + SVM + Árbol de decisión,4,0.5497786838838463
+LightGBM + Logística con curvas + SVM + Árbol de decisión,4,0.5492806577338714
+LightGBM + Bosque aleatorio + Logística con curvas + Árbol de decisión,4,0.548220694435732
+Gradient boosting (sklearn) + Logística con curvas + Red neuronal + Árbol de decisión,4,0.5477572505094068
+Gradient boosting (sklearn) + Logística con curvas + Árboles extremos + Árbol de decisión,4,0.5471782852893107
+Gradient boosting (sklearn) + Logística con curvas + Árbol de decisión,3,0.5462896631099594
+LightGBM + Logística con curvas + Árboles extremos + Árbol de decisión,4,0.5462679022854875
+LightGBM + Logística con curvas + Árbol de decisión,3,0.5461467429986453
+LightGBM + Logística con curvas + Red neuronal + Árbol de decisión,4,0.5457721176065405
+Gradient boosting (sklearn) + Logística con curvas + Árbol de decisión + Vecinos,4,0.5441966904653697
+LightGBM + Logística con curvas + Árbol de decisión + Vecinos,4,0.5438083932963267
+LightGBM + Gradient boosting (sklearn) + Red neuronal + Árbol de decisión,4,0.5434217679641475
+LightGBM + Gradient boosting (sklearn) + Árboles extremos + Árbol de decisión,4,0.5432921169750471
+LightGBM + Gradient boosting (sklearn) + SVM + Árbol de decisión,4,0.5428219355395012
+LightGBM + Gradient boosting (sklearn) + Logística con curvas + SVM,4,0.5418148537139975
+LightGBM + Gradient boosting (sklearn) + Logística con curvas + Red neuronal,4,0.5412397164763741
+LightGBM + Bosque aleatorio + Gradient boosting (sklearn) + Árbol de decisión,4,0.541154776071389
+LightGBM + Bosque aleatorio + Red neuronal + Árbol de decisión,4,0.5406075087358819
+LightGBM + Bosque aleatorio + SVM + Árbol de decisión,4,0.5399545809522049
+Bosque aleatorio + Gradient boosting (sklearn) + Red neuronal + Árbol de decisión,4,0.5398262405923088
+Bosque aleatorio + Logística con curvas + SVM + Árbol de decisión,4,0.5395157175830612
+Bosque aleatorio + Gradient boosting (sklearn) + SVM + Árbol de decisión,4,0.5389946936647001
+Bosque aleatorio + Logística con curvas + Árboles extremos + Árbol de decisión,4,0.5389144274027186
+Gradient boosting (sklearn) + XGBoost + Logística con curvas + Árbol de decisión,4,0.538844083380749
+Bosque aleatorio + Logística con curvas + Árbol de decisión,3,0.5388167155868377
+Bosque aleatorio + Gradient boosting (sklearn) + Logística con curvas + Red neuronal,4,0.5387104367482812
+Bosque aleatorio + Gradient boosting (sklearn) + Logística con curvas + SVM,4,0.5386839472534446
+Bosque aleatorio + Logística con curvas + Red neuronal + Árbol de decisión,4,0.5384494443490093
+LightGBM + Gradient boosting (sklearn) + Logística con curvas + Árboles extremos,4,0.5384310405752384
+Gradient boosting (sklearn) + Logística con curvas + Árbol de decisión + Logística,4,0.5376477439407717
+LightGBM + Gradient boosting (sklearn) + Árbol de decisión,3,0.53749018249756
+LightGBM + Gradient boosting (sklearn) + Árbol de decisión + Logística,4,0.5374719114485388
+Gradient boosting (sklearn) + Logística con curvas + Árboles extremos + SVM,4,0.5372651570998422
+Gradient boosting (sklearn) + Logística con curvas + SVM,3,0.5372198890749068
+LightGBM + Bosque aleatorio + Árboles extremos + Árbol de decisión,4,0.5368918514545857
+LightGBM + Gradient boosting (sklearn) + Árbol de decisión + Vecinos,4,0.5367076305645785
+Gradient boosting (sklearn) + Logística con curvas + Árboles extremos,3,0.5366643010956518
+LightGBM + XGBoost + Logística con curvas + Árbol de decisión,4,0.5364852195302336
+Bosque aleatorio + Gradient boosting (sklearn) + Logística con curvas + Árboles extremos,4,0.5363769535152924
+Bosque aleatorio + Gradient boosting (sklearn) + Árboles extremos + Árbol de decisión,4,0.5363323890877884
+Bosque aleatorio + Logística con curvas + Árbol de decisión + Vecinos,4,0.5359687190374067
+LightGBM + Bosque aleatorio + Logística con curvas + Red neuronal,4,0.5359017170519307
+Gradient boosting (sklearn) + Logística con curvas + Árboles extremos + Red neuronal,4,0.5356666418902452
+LightGBM + Bosque aleatorio + Logística con curvas + SVM,4,0.5352943446529299
+LightGBM + Logística con curvas + Árboles extremos,3,0.535161362361346
+LightGBM + Bosque aleatorio + Gradient boosting (sklearn) + Red neuronal,4,0.5351297435199602
+LightGBM + Logística con curvas + Árbol de decisión + Logística,4,0.5348279560037051
+LightGBM + Bosque aleatorio + Árbol de decisión,3,0.5345928091392436
+LightGBM + Logística con curvas + SVM,3,0.5344577553577832
+Bosque aleatorio + Gradient boosting (sklearn) + Árbol de decisión,3,0.5344253534075201
+LightGBM + Bosque aleatorio + Logística con curvas + Árboles extremos,4,0.5342777930481605
+Gradient boosting (sklearn) + Logística con curvas + Red neuronal,3,0.5341344794640068
+LightGBM + Logística con curvas + Árboles extremos + Red neuronal,4,0.5340489431123759
+Gradient boosting (sklearn) + Árboles extremos + Red neuronal + Árbol de decisión,4,0.5329738678281292
+Gradient boosting (sklearn) + Logística con curvas + SVM + Vecinos,4,0.5328548409815257
+LightGBM + Logística con curvas + Árboles extremos + SVM,4,0.532635752826411
+LightGBM + Bosque aleatorio + Árbol de decisión + Vecinos,4,0.5323966441865136
+LightGBM + XGBoost + SVM + Árbol de decisión,4,0.5323889090823068
+Bosque aleatorio + Gradient boosting (sklearn) + Árbol de decisión + Vecinos,4,0.5323593267474293
+Gradient boosting (sklearn) + XGBoost + SVM + Árbol de decisión,4,0.5322364086108654
+LightGBM + Gradient boosting (sklearn) + Árboles extremos,3,0.5322170056292497
+LightGBM + Bosque aleatorio + Gradient boosting (sklearn) + Logística con curvas,4,0.5319099452243577
+LightGBM + Gradient boosting (sklearn) + Red neuronal,3,0.5318378912899987
+Gradient boosting (sklearn) + Logística con curvas + Árboles extremos + Vecinos,4,0.531793712715188
+LightGBM + Bosque aleatorio + Gradient boosting (sklearn) + SVM,4,0.5317317128033063
+LightGBM + Árboles extremos + SVM + Árbol de decisión,4,0.5317100676002142
+LightGBM + XGBoost + Red neuronal + Árbol de decisión,4,0.5315404568123316
+LightGBM + Gradient boosting (sklearn) + Árboles extremos + Red neuronal,4,0.5313911892726877
+LightGBM + Logística con curvas + Árboles extremos + Vecinos,4,0.5313301241310896
+LightGBM + Gradient boosting (sklearn) + XGBoost + Árbol de decisión,4,0.5312677499588577
+Gradient boosting (sklearn) + Árboles extremos + SVM + Árbol de decisión,4,0.5312563585146178
+LightGBM + Árboles extremos + Red neuronal + Árbol de decisión,4,0.5311267831534511
+Gradient boosting (sklearn) + XGBoost + Red neuronal + Árbol de decisión,4,0.5310792588551829
+XGBoost + Logística con curvas + SVM + Árbol de decisión,4,0.5309749561727444
+Bosque aleatorio + Gradient boosting (sklearn) + Logística con curvas,3,0.5308739844013142
+LightGBM + SVM + Árbol de decisión,3,0.5305872669050511
+LightGBM + Árboles extremos + Árbol de decisión,3,0.5305352974517488
+LightGBM + Logística con curvas + Red neuronal,3,0.5304222439426881
+XGBoost + Logística con curvas + Red neuronal + Árbol de decisión,4,0.5303203285747495
+LightGBM + Red neuronal + Árbol de decisión,3,0.5301978658931663
+LightGBM + Gradient boosting (sklearn) + Árboles extremos + SVM,4,0.5301942824154673
+Bosque aleatorio + XGBoost + Logística con curvas + Árbol de decisión,4,0.5301408339230227
+Gradient boosting (sklearn) + Árboles extremos + Árbol de decisión,3,0.5300626663353831
+Gradient boosting (sklearn) + Red neuronal + Árbol de decisión,3,0.5300390638262589
+Gradient boosting (sklearn) + Logística con curvas + Red neuronal + Vecinos,4,0.5300092941831027
+Bosque aleatorio + Gradient boosting (sklearn) + Árbol de decisión + Logística,4,0.5298852918365865
+Bosque aleatorio + Gradient boosting (sklearn) + Logística con curvas + Vecinos,4,0.5298321120363532
+LightGBM + Bosque aleatorio + Gradient boosting (sklearn) + Árboles extremos,4,0.5298303717825456
+Gradient boosting (sklearn) + XGBoost + Árboles extremos + Árbol de decisión,4,0.5297473216474029
+XGBoost + Logística con curvas + Árboles extremos + Árbol de decisión,4,0.5296789442606643
+LightGBM + XGBoost + Árboles extremos + Árbol de decisión,4,0.5295708614273174
+LightGBM + Gradient boosting (sklearn) + Logística con curvas + Logística,4,0.52953824840052
+LightGBM + Logística con curvas + SVM + Vecinos,4,0.5294815387423202
+Logística con curvas + Árboles extremos + Árbol de decisión,3,0.5293173447633259
+LightGBM + Gradient boosting (sklearn) + Árboles extremos + Vecinos,4,0.5290079396917091
+LightGBM + Gradient boosting (sklearn) + Logística con curvas,3,0.5289833981707455
+LightGBM + Bosque aleatorio + XGBoost + Árbol de decisión,4,0.5285995906330961
+Gradient boosting (sklearn) + Logística con curvas + Red neuronal + SVM,4,0.5285289817749902
+LightGBM + Bosque aleatorio + Árbol de decisión + Logística,4,0.5285279975985029
+LightGBM + Gradient boosting (sklearn) + Logística con curvas + Vecinos,4,0.5283160566981902
+Logística con curvas + Árboles extremos + SVM + Árbol de decisión,4,0.528302960282653
+LightGBM + Gradient boosting (sklearn) + SVM,3,0.5282562182380911
+Bosque aleatorio + Gradient boosting (sklearn) + Logística con curvas + Logística,4,0.5280988479438654
+Gradient boosting (sklearn) + SVM + Árbol de decisión,3,0.5280595070643093
+Logística con curvas + Árboles extremos + Red neuronal + Árbol de decisión,4,0.5280458172126963
+Bosque aleatorio + Gradient boosting (sklearn) + Red neuronal,3,0.5277523657592916
+Bosque aleatorio + Gradient boosting (sklearn) + XGBoost + Árbol de decisión,4,0.5276317421833616
+LightGBM + Logística con curvas + Red neuronal + SVM,4,0.527520043897487
+LightGBM + Árboles extremos + Árbol de decisión + Vecinos,4,0.527294544022636
+LightGBM + Bosque aleatorio + Red neuronal,3,0.5272617157761361
+Gradient boosting (sklearn) + Red neuronal + SVM + Árbol de decisión,4,0.5271947211168224
+Bosque aleatorio + Gradient boosting (sklearn) + Árboles extremos + Red neuronal,4,0.5266947074496915
+LightGBM + Bosque aleatorio + Árboles extremos + SVM,4,0.5266561814694131
+LightGBM + Gradient boosting (sklearn) + Red neuronal + Vecinos,4,0.526654868403142
+Gradient boosting (sklearn) + XGBoost + Logística con curvas + Red neuronal,4,0.5266189443626149
+LightGBM + Red neuronal + SVM + Árbol de decisión,4,0.5264996866791849
+LightGBM + Logística con curvas + Red neuronal + Vecinos,4,0.5264645202593375
+Bosque aleatorio + Gradient boosting (sklearn) + Árboles extremos + SVM,4,0.5264329350863342
+LightGBM + Árboles extremos,2,0.5264224286235546
+Bosque aleatorio + Gradient boosting (sklearn) + Árboles extremos,3,0.5264171208704869
+LightGBM + SVM + Árbol de decisión + Vecinos,4,0.526364847010425
+Bosque aleatorio + Logística con curvas + Árboles extremos,3,0.5262620839486559
+LightGBM + Bosque aleatorio + Logística con curvas,3,0.5261741478591785
+Logística con curvas + Árboles extremos + Árbol de decisión + Vecinos,4,0.5260104327423359
+LightGBM + Red neuronal + Árbol de decisión + Vecinos,4,0.5259460617002987
+Gradient boosting (sklearn) + XGBoost + Logística con curvas + SVM,4,0.5258864871868503
+LightGBM + Bosque aleatorio + Árboles extremos + Red neuronal,4,0.5258478304402305
+LightGBM + Bosque aleatorio + Logística con curvas + Vecinos,4,0.5258252640984268
+LightGBM + Bosque aleatorio + Árboles extremos,3,0.5255975831196534
+LightGBM + Gradient boosting (sklearn) + SVM + Vecinos,4,0.5252255487866173
+LightGBM + Gradient boosting (sklearn) + Red neuronal + SVM,4,0.5251018616020457
+Gradient boosting (sklearn) + Red neuronal + Árbol de decisión + Vecinos,4,0.5249385288165732
+Gradient boosting (sklearn) + SVM + Árbol de decisión + Vecinos,4,0.5249009150991428
+Bosque aleatorio + Gradient boosting (sklearn) + SVM,3,0.5247762553131782
+Gradient boosting (sklearn) + XGBoost + Árbol de decisión + Logística,4,0.5245900223198989
+LightGBM + Bosque aleatorio + Gradient boosting (sklearn) + Logística,4,0.5245217478394176
+Gradient boosting (sklearn) + Logística con curvas + Árboles extremos + Logística,4,0.5243948993692006
+Gradient boosting (sklearn) + Árboles extremos,2,0.5243933943549298
+Gradient boosting (sklearn) + Logística con curvas + Vecinos,3,0.5241753427438098
+Bosque aleatorio + Gradient boosting (sklearn) + Árboles extremos + Vecinos,4,0.5240184633609541
+Gradient boosting (sklearn) + Logística con curvas,2,0.5239830580229426
+LightGBM + XGBoost + Árbol de decisión,3,0.5239645720162895
+Logística con curvas + SVM + Árbol de decisión,3,0.5239329614133766
+Bosque aleatorio + Logística con curvas + Árboles extremos + SVM,4,0.5239127953448093
+LightGBM + Gradient boosting (sklearn) + XGBoost + Red neuronal,4,0.5238341578574067
+Gradient boosting (sklearn) + Árboles extremos + Árbol de decisión + Vecinos,4,0.5236917059383923
+LightGBM + Árbol de decisión,2,0.5236739254933477
+LightGBM + XGBoost + Árbol de decisión + Vecinos,4,0.5235529594529693
+LightGBM + XGBoost + Logística con curvas + Red neuronal,4,0.5235261410094834
+LightGBM + Bosque aleatorio + Gradient boosting (sklearn) + Vecinos,4,0.5233901320228321
+Bosque aleatorio + XGBoost + Red neuronal + Árbol de decisión,4,0.5233840744647187
+Bosque aleatorio + Logística con curvas + Árbol de decisión + Logística,4,0.5233455211374639
+Gradient boosting (sklearn) + XGBoost + Árbol de decisión,3,0.523324548101568
+Bosque aleatorio + Gradient boosting (sklearn) + Red neuronal + Vecinos,4,0.5232136765625339
+Gradient boosting (sklearn) + XGBoost + Árbol de decisión + Vecinos,4,0.5231799484323935
+LightGBM + Gradient boosting (sklearn) + Vecinos,3,0.5231712534468101
+LightGBM + Bosque aleatorio + Árboles extremos + Vecinos,4,0.5231637332475858
+Bosque aleatorio + Logística con curvas + SVM,3,0.5230468263472505
+Bosque aleatorio + Logística con curvas + Árboles extremos + Red neuronal,4,0.5229881141400751
+XGBoost + Logística con curvas + Árbol de decisión,3,0.5227338039276159
+LightGBM + Bosque aleatorio + SVM,3,0.5227288088850701
+LightGBM + Bosque aleatorio + Gradient boosting (sklearn),3,0.5226805957522278
+Logística con curvas + Red neuronal + Árbol de decisión,3,0.5225299636724259
+Bosque aleatorio + XGBoost + Árboles extremos + Árbol de decisión,4,0.5223815990264096
+LightGBM + Gradient boosting (sklearn),2,0.5223573433789963
+Gradient boosting (sklearn) + XGBoost + Logística con curvas + Árboles extremos,4,0.5222211871497963
+Bosque aleatorio + XGBoost + SVM + Árbol de decisión,4,0.5219725223729178
+LightGBM + Bosque aleatorio + Logística con curvas + Logística,4,0.5218559457170452
+LightGBM + XGBoost + Logística con curvas + SVM,4,0.5218460088512447
+LightGBM + Bosque aleatorio + Red neuronal + Vecinos,4,0.521653658834665
+LightGBM + Gradient boosting (sklearn) + XGBoost + SVM,4,0.5216219153501329
+Gradient boosting (sklearn) + Árboles extremos + Árbol de decisión + Logística,4,0.5215869212794139
+Bosque aleatorio + Logística con curvas + Árboles extremos + Vecinos,4,0.5214088261134586
+Bosque aleatorio + Logística con curvas + Red neuronal,3,0.5213494491662423
+LightGBM + Gradient boosting (sklearn) + Árboles extremos + Logística,4,0.5211514997148485
+Gradient boosting (sklearn) + Árboles extremos + SVM,3,0.5211290690431456
+LightGBM + Árbol de decisión + Vecinos,3,0.5209306592170049
+Bosque aleatorio + Gradient boosting (sklearn) + XGBoost + Red neuronal,4,0.5207769172234511
+LightGBM + Bosque aleatorio + XGBoost + Red neuronal,4,0.5207085895396917
+Bosque aleatorio + Árboles extremos + SVM + Árbol de decisión,4,0.5206288131388435
+XGBoost + Logística con curvas + Árbol de decisión + Vecinos,4,0.520454361424545
+LightGBM + XGBoost + Logística con curvas + Árboles extremos,4,0.520376376611021
+LightGBM + XGBoost + Árbol de decisión + Logística,4,0.520324528129962
+Bosque aleatorio + Gradient boosting (sklearn) + SVM + Vecinos,4,0.5203195975088878
+Logística con curvas + SVM + Árbol de decisión + Vecinos,4,0.5199987275421163
+Gradient boosting (sklearn) + Árboles extremos + Red neuronal,3,0.5199698941679842
+LightGBM + Gradient boosting (sklearn) + XGBoost + Árboles extremos,4,0.5199492436386097
+LightGBM + Logística con curvas,2,0.5197585649092625
+LightGBM + Logística con curvas + Vecinos,3,0.5197039187748759
+Bosque aleatorio + Árboles extremos + Red neuronal + Árbol de decisión,4,0.5194517697039907
+Gradient boosting (sklearn) + XGBoost + Árboles extremos + Red neuronal,4,0.5191079075421471
+Logística con curvas + Red neuronal + SVM + Árbol de decisión,4,0.5189868601743312
+LightGBM + Bosque aleatorio + SVM + Vecinos,4,0.5188926519370779
+Bosque aleatorio + Logística con curvas,2,0.5188604540544023
+LightGBM + Árboles extremos + SVM,3,0.5187106364705348
+Bosque aleatorio + Gradient boosting (sklearn) + Red neuronal + SVM,4,0.5184994452094609
+LightGBM + Árboles extremos + Red neuronal,3,0.5184463557712518
+Bosque aleatorio + Gradient boosting (sklearn) + Vecinos,3,0.5184382546822135
+LightGBM + Árboles extremos + Árbol de decisión + Logística,4,0.5182872895944297
+Bosque aleatorio + XGBoost + Logística con curvas + Red neuronal,4,0.5182164096624351
+LightGBM + Árboles extremos + Vecinos,3,0.518072741819892
+Gradient boosting (sklearn) + XGBoost + Árboles extremos + SVM,4,0.5179622563586838
+Bosque aleatorio + Gradient boosting (sklearn),2,0.5179123462620946
+Bosque aleatorio + Gradient boosting (sklearn) + XGBoost + SVM,4,0.5178327796915034
+LightGBM + Gradient boosting (sklearn) + SVM + Logística,4,0.5176942457170781
+Gradient boosting (sklearn) + Logística con curvas + SVM + Logística,4,0.5176365792528493
+LightGBM + XGBoost + Árboles extremos + Red neuronal,4,0.517459334287473
+LightGBM + Bosque aleatorio,2,0.5173354367675222
+LightGBM + Bosque aleatorio + Red neuronal + SVM,4,0.5172770521088115
+LightGBM + Bosque aleatorio + Vecinos,3,0.5172474786973598
+Logística con curvas + Red neuronal + Árbol de decisión + Vecinos,4,0.5168956945328929
+Bosque aleatorio + Gradient boosting (sklearn) + XGBoost + Logística con curvas,4,0.5167824862621
+Bosque aleatorio + Gradient boosting (sklearn) + XGBoost + Árboles extremos,4,0.5166251171005855
+XGBoost + Árboles extremos + SVM + Árbol de decisión,4,0.516624536322723
+Gradient boosting (sklearn) + SVM + Árbol de decisión + Logística,4,0.5164622481318653
+LightGBM + Gradient boosting (sklearn) + XGBoost + Logística con curvas,4,0.5164569705965497
+Gradient boosting (sklearn) + Árbol de decisión,2,0.5163850686653929
+LightGBM + Logística con curvas + Árboles extremos + Logística,4,0.5163705071274802
+LightGBM + Gradient boosting (sklearn) + Logística,3,0.5162749184817904
+Bosque aleatorio + Logística con curvas + SVM + Vecinos,4,0.5162033839221667
+Gradient boosting (sklearn) + Árbol de decisión + Vecinos,3,0.5161235439569211
+Bosque aleatorio + Logística con curvas + Red neuronal + Vecinos,4,0.5158703954222363
+Bosque aleatorio + Árboles extremos + Árbol de decisión,3,0.5157192406249254
+Gradient boosting (sklearn) + Árboles extremos + Vecinos,3,0.5157023706460799
+Bosque aleatorio + XGBoost + Logística con curvas + SVM,4,0.5156338276366488
+Bosque aleatorio + Gradient boosting (sklearn) + Árboles extremos + Logística,4,0.5155933386259646
+Gradient boosting (sklearn) + Logística con curvas + Logística,3,0.5154555153754713
+Bosque aleatorio + SVM + Árbol de decisión,3,0.5153895303899371
+LightGBM + XGBoost + Árboles extremos + SVM,4,0.5152560911822245
+Logística con curvas + Árboles extremos,2,0.5151636749320067
+Bosque aleatorio + XGBoost + Árbol de decisión,3,0.5151633666941218
+Logística con curvas + Árbol de decisión,2,0.5151115503311126
+Bosque aleatorio + Logística con curvas + Vecinos,3,0.5149884957413458
+Gradient boosting (sklearn) + XGBoost + Red neuronal,3,0.5149805296284206
+LightGBM + Red neuronal,2,0.5149752642962315
+Gradient boosting (sklearn) + Árbol de decisión + Logística,3,0.514533448410101
+XGBoost + Logística con curvas + Árbol de decisión + Logística,4,0.5143906160139308
+Gradient boosting (sklearn) + XGBoost + Árboles extremos,3,0.514312321196331
+Gradient boosting (sklearn) + Red neuronal,2,0.5143057748096446
+LightGBM + XGBoost + Red neuronal,3,0.5142993105473765
+LightGBM + Bosque aleatorio + XGBoost + Árboles extremos,4,0.5141735298616907
+LightGBM + SVM + Árbol de decisión + Logística,4,0.5141278504822868
+LightGBM + Gradient boosting (sklearn) + XGBoost + Logística,4,0.5140913977603384
+Bosque aleatorio + XGBoost + Logística con curvas + Árboles extremos,4,0.513940556868765
+XGBoost + Logística con curvas + Árboles extremos + Red neuronal,4,0.5139292931108014
+LightGBM + Bosque aleatorio + XGBoost + SVM,4,0.5138308272585501
+Bosque aleatorio + Red neuronal + Árbol de decisión,3,0.5138092458641293
+Gradient boosting (sklearn) + XGBoost + Logística con curvas + Logística,4,0.5137452695540341
+Gradient boosting (sklearn) + Árboles extremos + Red neuronal + Vecinos,4,0.5136173989909913
+LightGBM + SVM,2,0.5135765715650545
+Gradient boosting (sklearn) + SVM,2,0.51354241693446
+Bosque aleatorio + Logística con curvas + Red neuronal + SVM,4,0.5135084758441506
+Logística con curvas + Árbol de decisión + Vecinos,3,0.5134741308011176
+XGBoost + Árboles extremos + Red neuronal + Árbol de decisión,4,0.5134565604240907
+Bosque aleatorio + Árboles extremos + Árbol de decisión + Vecinos,4,0.5132084845709869
+LightGBM + Bosque aleatorio + Árboles extremos + Logística,4,0.5130954874777854
+Gradient boosting (sklearn) + Árboles extremos + Red neuronal + SVM,4,0.512668781827968
+Bosque aleatorio + XGBoost + Árbol de decisión + Vecinos,4,0.5121735177838018
+Gradient boosting (sklearn) + Árboles extremos + SVM + Vecinos,4,0.5120408500495535
+LightGBM + Bosque aleatorio + XGBoost + Logística con curvas,4,0.5119749350846945
+LightGBM + Árboles extremos + Red neuronal + Vecinos,4,0.5118640959750126
+LightGBM + Gradient boosting (sklearn) + Vecinos + Logística,4,0.5117885480567435
+LightGBM + Árboles extremos + SVM + Vecinos,4,0.5117073194827542
+Gradient boosting (sklearn) + Logística con curvas + Vecinos + Logística,4,0.5116975628122058
+Bosque aleatorio + SVM + Árbol de decisión + Vecinos,4,0.5116330421268447
+LightGBM + Bosque aleatorio + Gradient boosting (sklearn) + XGBoost,4,0.511513992691625
+Gradient boosting (sklearn) + XGBoost + Red neuronal + Vecinos,4,0.5114754389574514
+XGBoost + Logística con curvas + Árboles extremos + SVM,4,0.5114630247873067
+LightGBM + Logística con curvas + SVM + Logística,4,0.5114609636702248
+Bosque aleatorio + Árboles extremos,2,0.5113383315471103
+LightGBM + XGBoost + Árboles extremos,3,0.5112624350868342
+Gradient boosting (sklearn) + XGBoost + SVM,3,0.5111135310276672
+LightGBM + Árboles extremos + Red neuronal + SVM,4,0.5108770427374791
+Gradient boosting (sklearn) + XGBoost + Red neuronal + SVM,4,0.5107842594378615
+Gradient boosting (sklearn) + XGBoost + Logística con curvas + Vecinos,4,0.5107316312715152
+Bosque aleatorio + Red neuronal + SVM + Árbol de decisión,4,0.5106680518174022
+Logística con curvas + Árboles extremos + Red neuronal,3,0.5101611030950293
+Gradient boosting (sklearn) + XGBoost + Árboles extremos + Vecinos,4,0.5101392467877819
+Gradient boosting (sklearn) + XGBoost + Logística con curvas,3,0.5101351471421399
+XGBoost + Árboles extremos + Árbol de decisión,3,0.5100996160098819
+Bosque aleatorio + Gradient boosting (sklearn) + Logística,3,0.5100278994189376
+LightGBM + Árbol de decisión + Logística,3,0.5100117788643048
+Bosque aleatorio + Red neuronal + Árbol de decisión + Vecinos,4,0.5099167257032916
+Bosque aleatorio + XGBoost + Árbol de decisión + Logística,4,0.509719639531763
+LightGBM + Vecinos,2,0.5094408286528016
+Bosque aleatorio + Gradient boosting (sklearn) + SVM + Logística,4,0.5093989635630526
+LightGBM + XGBoost + Red neuronal + Vecinos,4,0.509361714841594
+Gradient boosting (sklearn) + Árbol de decisión + Vecinos + Logística,4,0.5092605488940097
+Logística con curvas + Árboles extremos + Árbol de decisión + Logística,4,0.5092164531918466
+Logística con curvas + Árboles extremos + SVM,3,0.5091880586919408
+Logística con curvas + Árboles extremos + Vecinos,3,0.509112976199195
+Bosque aleatorio + XGBoost + Árboles extremos + Red neuronal,4,0.5088528080796832
+Bosque aleatorio + Gradient boosting (sklearn) + XGBoost + Logística,4,0.5087093830380987
+LightGBM + Gradient boosting (sklearn) + XGBoost + Vecinos,4,0.508404968036153
+LightGBM + Gradient boosting (sklearn) + Red neuronal + Logística,4,0.5083284425839831
+LightGBM + XGBoost + Red neuronal + SVM,4,0.5083050520497572
+LightGBM + XGBoost + Árboles extremos + Vecinos,4,0.5082091841455942
+XGBoost + Red neuronal + Árbol de decisión,3,0.5081177529553814
+XGBoost + SVM + Árbol de decisión,3,0.5080763967732149
+LightGBM + Gradient boosting (sklearn) + XGBoost,3,0.5076030001507876
+XGBoost + Logística con curvas + Árboles extremos,3,0.5073119746618986
+Gradient boosting (sklearn) + Red neuronal + SVM,3,0.5071750640509153
+Gradient boosting (sklearn) + Vecinos,2,0.5071271036751308
+Gradient boosting (sklearn) + XGBoost + Árboles extremos + Logística,4,0.506673743146382
+LightGBM + XGBoost + SVM,3,0.5066473603693347
+LightGBM + Red neuronal + Vecinos,3,0.5062237081315798
+XGBoost + Árboles extremos + Árbol de decisión + Vecinos,4,0.5062155912457829
+Gradient boosting (sklearn) + XGBoost + SVM + Vecinos,4,0.5061918311207317
+XGBoost + Logística con curvas + Red neuronal,3,0.5061784860764114
+LightGBM + Bosque aleatorio + Logística,3,0.5061620336309017
+XGBoost + Red neuronal + SVM + Árbol de decisión,4,0.5061291916254284
+Bosque aleatorio + XGBoost + Árboles extremos + SVM,4,0.5060055121787933
+LightGBM + XGBoost + Logística con curvas + Logística,4,0.5059789960782322
+Gradient boosting (sklearn) + Red neuronal + Árbol de decisión + Logística,4,0.5059726346254918
+Gradient boosting (sklearn) + Logística con curvas + Red neuronal + Logística,4,0.5058751293756945
+LightGBM + Red neuronal + SVM,3,0.5057989218809128
+LightGBM + SVM + Vecinos,3,0.505714723861742
+LightGBM + XGBoost + Logística con curvas + Vecinos,4,0.5054613342722208
+LightGBM + Bosque aleatorio + SVM + Logística,4,0.5054591691895439
+Bosque aleatorio + Gradient boosting (sklearn) + XGBoost + Vecinos,4,0.5054241106485292
+Gradient boosting (sklearn) + Red neuronal + Vecinos,3,0.5053805460823552
+LightGBM + Bosque aleatorio + XGBoost + Logística,4,0.5052039554925485
+Bosque aleatorio + Logística con curvas + Árboles extremos + Logística,4,0.5051925045411559
+Bosque aleatorio + Gradient boosting (sklearn) + Vecinos + Logística,4,0.5049841498505799
+LightGBM + Árbol de decisión + Vecinos + Logística,4,0.5047754901793052
+XGBoost + Logística con curvas + SVM,3,0.5047229352703438
+Bosque aleatorio + Gradient boosting (sklearn) + XGBoost,3,0.5044739242279944
+XGBoost + Logística con curvas + Árboles extremos + Vecinos,4,0.5044500259716279
+XGBoost + Logística con curvas + Red neuronal + SVM,4,0.5043378553555036
+LightGBM + Logística con curvas + Logística,3,0.5043239966482653
+Bosque aleatorio + XGBoost + Red neuronal,3,0.504261718820003
+LightGBM + XGBoost + SVM + Vecinos,4,0.5042501752706028
+Bosque aleatorio + Árboles extremos + Red neuronal,3,0.5042422833900206
+Bosque aleatorio + Árboles extremos + Vecinos,3,0.5041450990994606
+Gradient boosting (sklearn) + SVM + Vecinos,3,0.5041059830578496
+XGBoost + SVM + Árbol de decisión + Vecinos,4,0.5039130341635211
+LightGBM + XGBoost + Logística con curvas,3,0.5037086432370542
+XGBoost + Red neuronal + Árbol de decisión + Vecinos,4,0.5032693846977578
+Bosque aleatorio + Árboles extremos + SVM,3,0.5031956026536287
+Bosque aleatorio + XGBoost + Árboles extremos,3,0.5029124692736796
+Bosque aleatorio + Árboles extremos + Árbol de decisión + Logística,4,0.5027462171379179
+Bosque aleatorio + Árbol de decisión,2,0.5026758419667183
+Bosque aleatorio + Árbol de decisión + Vecinos,3,0.5025842686652954
+Logística con curvas + Árboles extremos + SVM + Vecinos,4,0.5024859516052325
+LightGBM + Red neuronal + Árbol de decisión + Logística,4,0.5024576416475938
+Logística con curvas + Árboles extremos + Red neuronal + Vecinos,4,0.5022589655366326
+XGBoost + Logística con curvas + Red neuronal + Vecinos,4,0.5021350012892325
+LightGBM + Bosque aleatorio + XGBoost,3,0.5017953346804023
+LightGBM + Bosque aleatorio + XGBoost + Vecinos,4,0.5014557947956424
+Bosque aleatorio + XGBoost + Logística con curvas,3,0.5013726948352674
+Gradient boosting (sklearn) + XGBoost + SVM + Logística,4,0.5012864130587583
+Bosque aleatorio + Gradient boosting (sklearn) + Red neuronal + Logística,4,0.5011781648805803
+LightGBM + XGBoost + Árboles extremos + Logística,4,0.5011701190166453
+Bosque aleatorio + XGBoost + Logística con curvas + Vecinos,4,0.5009798656801245
+LightGBM + Logística con curvas + Vecinos + Logística,4,0.5009603193924281
+Gradient boosting (sklearn) + Árboles extremos + Logística,3,0.500606688870361
+XGBoost + Logística con curvas + SVM + Vecinos,4,0.5004816088378723
+LightGBM + Bosque aleatorio + Vecinos + Logística,4,0.5004651423692588
+Logística con curvas + SVM + Árbol de decisión + Logística,4,0.5003633379944419
+LightGBM + Red neuronal + SVM + Vecinos,4,0.5000380972848143
+Bosque aleatorio + XGBoost + Logística con curvas + Logística,4,0.4999537539280845
+Logística con curvas + Árboles extremos + Red neuronal + SVM,4,0.4996151854343586
+Árboles extremos + Red neuronal + SVM + Árbol de decisión,4,0.49960152408463665
+Gradient boosting (sklearn) + Red neuronal + SVM + Vecinos,4,0.4995533291895352
+Bosque aleatorio + XGBoost + Árboles extremos + Vecinos,4,0.49942342650915605
+Gradient boosting (sklearn) + XGBoost + Logística,3,0.49909867766177757
+Bosque aleatorio + XGBoost + Red neuronal + Vecinos,4,0.4990265914661704
+Gradient boosting (sklearn) + Árboles extremos + SVM + Logística,4,0.4989744918792026
+LightGBM + Logística con curvas + Red neuronal + Logística,4,0.49835711157297347
+Árboles extremos + SVM + Árbol de decisión,3,0.49799505625536056
+Bosque aleatorio + XGBoost + Red neuronal + SVM,4,0.4978101596733312
+Árboles extremos + Red neuronal + Árbol de decisión,3,0.4970482800864368
+XGBoost + Árboles extremos + Árbol de decisión + Logística,4,0.49669838286216095
+Bosque aleatorio + XGBoost + SVM,3,0.4964112254515918
+Bosque aleatorio + SVM + Árbol de decisión + Logística,4,0.49625922944886036
+Árboles extremos + SVM + Árbol de decisión + Vecinos,4,0.4961841107125571
+Bosque aleatorio + Logística con curvas + SVM + Logística,4,0.49593076234019995
+Logística con curvas + SVM,2,0.4957846800731869
+Bosque aleatorio + Árboles extremos + Red neuronal + SVM,4,0.49575139771362575
+LightGBM + Bosque aleatorio + Red neuronal + Logística,4,0.49548521365693843
+Gradient boosting (sklearn) + XGBoost + Vecinos,3,0.4953539555557245
+Bosque aleatorio + Árboles extremos + SVM + Vecinos,4,0.49527322929138345
+Gradient boosting (sklearn) + XGBoost,2,0.49511673161813397
+LightGBM + XGBoost + SVM + Logística,4,0.49486945258719905
+XGBoost + Árboles extremos + Red neuronal,3,0.49478350676762695
+Bosque aleatorio + Red neuronal,2,0.4946186609696319
+Bosque aleatorio + Árboles extremos + Red neuronal + Vecinos,4,0.4946029924351128
+Bosque aleatorio + Vecinos,2,0.49453026811031053
+Gradient boosting (sklearn) + Árboles extremos + Vecinos + Logística,4,0.49446683735421404
+LightGBM + Árboles extremos + SVM + Logística,4,0.4943988287354661
+XGBoost + Árbol de decisión,2,0.49421722203124796
+Gradient boosting (sklearn) + XGBoost + Vecinos + Logística,4,0.4936434522761742
+LightGBM + Árboles extremos + Logística,3,0.4935742197996515
+Logística con curvas + Red neuronal,2,0.49294574770559274
+XGBoost + Logística con curvas + Árboles extremos + Logística,4,0.4927727652784629
+Bosque aleatorio + XGBoost + SVM + Vecinos,4,0.4925138851336443
+Logística con curvas + Árbol de decisión + Logística,3,0.49228885376800713
+XGBoost + Árboles extremos + SVM,3,0.49226902083134016
+XGBoost + Árbol de decisión + Vecinos,3,0.49212598484557835
+Bosque aleatorio + Logística con curvas + Logística,3,0.49187789725192166
+Árboles extremos + Red neuronal + Árbol de decisión + Vecinos,4,0.491654917646721
+Gradient boosting (sklearn) + XGBoost + Red neuronal + Logística,4,0.4915649241157811
+Bosque aleatorio + XGBoost + Árboles extremos + Logística,4,0.4914172403385032
+XGBoost + Árboles extremos,2,0.4913247490653978
+LightGBM + XGBoost,2,0.49083495908726216
+Gradient boosting (sklearn) + SVM + Logística,3,0.49079229723141227
+XGBoost + SVM + Árbol de decisión + Logística,4,0.490167229249921
+LightGBM + XGBoost + Vecinos,3,0.48996461750103587
+Bosque aleatorio + Árbol de decisión + Logística,3,0.48966352005353153
+XGBoost + Árboles extremos + Red neuronal + SVM,4,0.48954688599634877
+Logística con curvas + Red neuronal + SVM,3,0.4891621888129766
+Bosque aleatorio + SVM,2,0.4891040444787905
+LightGBM + XGBoost + Logística,3,0.48889899866348063
+XGBoost + Árboles extremos + Red neuronal + Vecinos,4,0.4883734467231724
+Logística con curvas + Red neuronal + Árbol de decisión + Logística,4,0.488157876776444
+Gradient boosting (sklearn) + Árboles extremos + Red neuronal + Logística,4,0.4881204057988454
+Logística con curvas + Árbol de decisión + Vecinos + Logística,4,0.4880076865039517
+Bosque aleatorio + Logística con curvas + Vecinos + Logística,4,0.4873932941318737
+XGBoost + Logística con curvas + SVM + Logística,4,0.48732377471984967
+LightGBM + Árboles extremos + Vecinos + Logística,4,0.4873034513626688
+Logística con curvas + SVM + Vecinos,3,0.48678523407571517
+Bosque aleatorio + Red neuronal + Árbol de decisión + Logística,4,0.4867432156879169
+Bosque aleatorio + Red neuronal + SVM,3,0.4862949517012038
+XGBoost + Árboles extremos + SVM + Vecinos,4,0.48603839953854805
+Árboles extremos + Árbol de decisión,2,0.48532662340945987
+XGBoost + Logística con curvas,2,0.4852689479814566
+Bosque aleatorio + Árbol de decisión + Vecinos + Logística,4,0.4850094170422023
+Logística con curvas + Red neuronal + Vecinos,3,0.48498215527301836
+XGBoost + Árboles extremos + Vecinos,3,0.4849304736620136
+LightGBM + XGBoost + Vecinos + Logística,4,0.4849128705037943
+Bosque aleatorio + Red neuronal + Vecinos,3,0.4848437512232349
+Bosque aleatorio + Logística con curvas + Red neuronal + Logística,4,0.48477651495502555
+XGBoost + Logística con curvas + Vecinos,3,0.48432832256177166
+Gradient boosting (sklearn) + SVM + Vecinos + Logística,4,0.4842106987152369
+LightGBM + XGBoost + Red neuronal + Logística,4,0.4841943704102921
+LightGBM + SVM + Logística,3,0.48336897158167
+XGBoost + Árbol de decisión + Logística,3,0.48323883662551903
+Red neuronal + SVM + Árbol de decisión,3,0.4826795074221153
+Árboles extremos + Árbol de decisión + Vecinos,3,0.48264569325520407
+Bosque aleatorio + SVM + Vecinos,3,0.4826009211029829
+LightGBM + Árboles extremos + Red neuronal + Logística,4,0.4822779047356555
+Bosque aleatorio + XGBoost + SVM + Logística,4,0.4817657168302942
+Gradient boosting (sklearn) + Red neuronal + SVM + Logística,4,0.4817512751909965
+Bosque aleatorio + XGBoost,2,0.4816799042671669
+Logística con curvas + Red neuronal + SVM + Vecinos,4,0.4814069214370456
+XGBoost + Red neuronal + Árbol de decisión + Logística,4,0.4811452056081087
+Bosque aleatorio + XGBoost + Vecinos,3,0.4808130880719329
+Bosque aleatorio + Red neuronal + SVM + Vecinos,4,0.4798063230843986
+Logística con curvas + Árboles extremos + SVM + Logística,4,0.4795145890061262
+Árboles extremos + SVM + Árbol de decisión + Logística,4,0.47917033269054377
+XGBoost + Red neuronal,2,0.4789369483618123
+Gradient boosting (sklearn) + Logística,2,0.47893272931710346
+LightGBM + SVM + Vecinos + Logística,4,0.47870939178324934
+LightGBM + Gradient boosting (sklearn) + Árbol de decisión + Bayes ingenuo,4,0.478625780680144
+Gradient boosting (sklearn) + Logística con curvas + Árbol de decisión + Bayes ingenuo,4,0.4783481930093849
+Logística con curvas + Vecinos,2,0.4775204761472041
+Red neuronal + SVM + Árbol de decisión + Vecinos,4,0.47749521725397254
+XGBoost + Árbol de decisión + Vecinos + Logística,4,0.47729215537993286
+LightGBM + Red neuronal + SVM + Logística,4,0.47663231062860995
+XGBoost + Red neuronal + SVM,3,0.47656015135109997
+Bosque aleatorio + XGBoost + Logística,3,0.47534331600517443
+Bosque aleatorio + Árboles extremos + SVM + Logística,4,0.4745141525112049
+Bosque aleatorio + Árboles extremos + Logística,3,0.4745062261614592
+XGBoost + Logística con curvas + Red neuronal + Logística,4,0.47378415205545743
+Gradient boosting (sklearn) + Red neuronal + Logística,3,0.4732452657126772
+XGBoost + Logística con curvas + Logística,3,0.47270878455089094
+Logística con curvas + Árboles extremos + Logística,3,0.4727013913132572
+Bosque aleatorio + XGBoost + Red neuronal + Logística,4,0.47242617886717386
+Gradient boosting (sklearn) + Vecinos + Logística,3,0.47231069325644803
+XGBoost + SVM,2,0.4714713827775088
+Bosque aleatorio + Gradient boosting (sklearn) + Árbol de decisión + Bayes ingenuo,4,0.47092881573605516
+XGBoost + Red neuronal + SVM + Vecinos,4,0.47073113586160603
+LightGBM + Logística con curvas + Árbol de decisión + Bayes ingenuo,4,0.47059754303253726
+Red neuronal + Árbol de decisión,2,0.4705074204675079
+XGBoost + Red neuronal + Vecinos,3,0.47030884383783916
+XGBoost + Logística con curvas + Vecinos + Logística,4,0.4700616616564858
+Bosque aleatorio + XGBoost + Vecinos + Logística,4,0.46997614517360226
+Árboles extremos + Red neuronal + Árbol de decisión + Logística,4,0.4699305256390204
+Árboles extremos + Red neuronal + SVM,3,0.46893893813934107
+Logística con curvas + Árboles extremos + Red neuronal + Logística,4,0.46892466629266816
+Árboles extremos + Red neuronal,2,0.46880048869847285
+XGBoost + Árboles extremos + SVM + Logística,4,0.46870047953046223
+Gradient boosting (sklearn) + Red neuronal + Árbol de decisión + Bayes ingenuo,4,0.46843153222801104
+Gradient boosting (sklearn) + Red neuronal + Vecinos + Logística,4,0.4682991459194142
+Gradient boosting (sklearn) + SVM + Árbol de decisión + Bayes ingenuo,4,0.46806288311300037
+Logística con curvas + Árboles extremos + Vecinos + Logística,4,0.46804201797772765
+Bosque aleatorio + Árboles extremos + Vecinos + Logística,4,0.467732027921845
+Árboles extremos + Árbol de decisión + Logística,3,0.46768577961083124
+SVM + Árbol de decisión + Vecinos,3,0.4676389535823386
+SVM + Árbol de decisión,2,0.4674199917370085
+Gradient boosting (sklearn) + Árboles extremos + Árbol de decisión + Bayes ingenuo,4,0.4672233454809275
+Bosque aleatorio + Árboles extremos + Red neuronal + Logística,4,0.46657511877259605
+Árboles extremos + SVM,2,0.46639264117385315
+LightGBM + Logística,2,0.46573416144657853
+Red neuronal + Árbol de decisión + Vecinos,3,0.4657256964520602
+XGBoost + SVM + Vecinos,3,0.4653587699299288
+LightGBM + Red neuronal + Logística,3,0.46470106826533275
+Árboles extremos + Vecinos,2,0.464323149069573
+LightGBM + Bosque aleatorio + Árbol de decisión + Bayes ingenuo,4,0.46398790193358647
+Árboles extremos + Árbol de decisión + Vecinos + Logística,4,0.4630873301097701
+LightGBM + Árboles extremos + Árbol de decisión + Bayes ingenuo,4,0.463030780484156
+LightGBM + SVM + Árbol de decisión + Bayes ingenuo,4,0.46291353344970176
+XGBoost + Árboles extremos + Logística,3,0.4623283169419266
+LightGBM + Red neuronal + Árbol de decisión + Bayes ingenuo,4,0.4613794848284825
+Árboles extremos + Red neuronal + SVM + Vecinos,4,0.46073803985033945
+Gradient boosting (sklearn) + XGBoost + Árbol de decisión + Bayes ingenuo,4,0.46069417976196636
+XGBoost + Árboles extremos + Red neuronal + Logística,4,0.46029683866111026
+LightGBM + Gradient boosting (sklearn) + Logística con curvas + Bayes ingenuo,4,0.4598283309820385
+LightGBM + Vecinos + Logística,3,0.4598266912565485
+LightGBM + Red neuronal + Vecinos + Logística,4,0.4593797941202509
+XGBoost + Árboles extremos + Vecinos + Logística,4,0.4586391274959002
+LightGBM + Gradient boosting (sklearn) + SVM + Bayes ingenuo,4,0.45804230647384697
+Bosque aleatorio + Logística con curvas + Árbol de decisión + Bayes ingenuo,4,0.4574520693701988
+LightGBM + Gradient boosting (sklearn) + Red neuronal + Bayes ingenuo,4,0.457035156493914
+Logística con curvas + Red neuronal + SVM + Logística,4,0.45621640244280826
+Logística con curvas + SVM + Logística,3,0.4561005055698543
+Red neuronal + SVM + Árbol de decisión + Logística,4,0.4557981025088863
+Árboles extremos + Red neuronal + Vecinos,3,0.4557721570134784
+Árboles extremos + SVM + Vecinos,3,0.45576851795169027
+Bosque aleatorio + SVM + Logística,3,0.45541511327709483
+Bosque aleatorio + Red neuronal + SVM + Logística,4,0.4552565926658834
+Bosque aleatorio + Gradient boosting (sklearn) + Logística con curvas + Bayes ingenuo,4,0.4542699680858666
+Logística con curvas + Árboles extremos + Árbol de decisión + Bayes ingenuo,4,0.45395111209295796
+LightGBM + XGBoost + Árbol de decisión + Bayes ingenuo,4,0.45294168790304046
+Gradient boosting (sklearn) + Logística con curvas + Árboles extremos + Bayes ingenuo,4,0.45284136289987253
+LightGBM + Gradient boosting (sklearn) + Árboles extremos + Bayes ingenuo,4,0.4527142550027856
+Gradient boosting (sklearn) + Logística con curvas + SVM + Bayes ingenuo,4,0.4510597438523039
+LightGBM + Bosque aleatorio + Gradient boosting (sklearn) + Bayes ingenuo,4,0.4508591241225652
+Logística con curvas + SVM + Vecinos + Logística,4,0.45050736230104926
+Gradient boosting (sklearn) + Logística con curvas + Red neuronal + Bayes ingenuo,4,0.4501132842651281
+XGBoost + Red neuronal + SVM + Logística,4,0.4496432322549171
+SVM + Árbol de decisión + Logística,3,0.4490682405192009
+Bosque aleatorio + SVM + Vecinos + Logística,4,0.448878613033638
+Bosque aleatorio + Gradient boosting (sklearn) + SVM + Bayes ingenuo,4,0.4487801887440775
+Bosque aleatorio + Gradient boosting (sklearn) + Red neuronal + Bayes ingenuo,4,0.44841523975739456
+Bosque aleatorio + Árboles extremos + Árbol de decisión + Bayes ingenuo,4,0.4478280356630494
+SVM + Árbol de decisión + Vecinos + Logística,4,0.4474137149384122
+XGBoost + SVM + Logística,3,0.4471249233553674
+Logística con curvas + SVM + Árbol de decisión + Bayes ingenuo,4,0.4471132683052001
+XGBoost + Logística con curvas + Árbol de decisión + Bayes ingenuo,4,0.44702560911914435
+LightGBM + Bosque aleatorio + Logística con curvas + Bayes ingenuo,4,0.44628769482024283
+Bosque aleatorio + Red neuronal + Árbol de decisión + Bayes ingenuo,4,0.44619057241892884
+Logística con curvas + Red neuronal + Árbol de decisión + Bayes ingenuo,4,0.4459289214922809
+Bosque aleatorio + SVM + Árbol de decisión + Bayes ingenuo,4,0.44530942400061524
+Bosque aleatorio + Gradient boosting (sklearn) + Árboles extremos + Bayes ingenuo,4,0.4452249056051837
+LightGBM + Logística con curvas + SVM + Bayes ingenuo,4,0.44509189921544057
+LightGBM + Logística con curvas + Árboles extremos + Bayes ingenuo,4,0.44487429989395044
+Gradient boosting (sklearn) + Árbol de decisión + Logística + Bayes ingenuo,4,0.4438295356294606
+Gradient boosting (sklearn) + Árboles extremos + SVM + Bayes ingenuo,4,0.44341522107987374
+XGBoost + SVM + Vecinos + Logística,4,0.44335574193837535
+LightGBM + Bosque aleatorio + SVM + Bayes ingenuo,4,0.44282693421203256
+LightGBM + Logística con curvas + Red neuronal + Bayes ingenuo,4,0.4421738592682679
+Bosque aleatorio + Red neuronal + Logística,3,0.44199503874022217
+XGBoost + Árboles extremos + Árbol de decisión + Bayes ingenuo,4,0.4418882520138758
+LightGBM + Bosque aleatorio + Red neuronal + Bayes ingenuo,4,0.4416141732592335
+Gradient boosting (sklearn) + Árboles extremos + Red neuronal + Bayes ingenuo,4,0.44137104292348617
+Gradient boosting (sklearn) + Árbol de decisión + Bayes ingenuo,3,0.44091466858736045
+Bosque aleatorio + XGBoost + Árbol de decisión + Bayes ingenuo,4,0.44089860789613483
+XGBoost + Vecinos,2,0.44065730859552044
+XGBoost + Red neuronal + Árbol de decisión + Bayes ingenuo,4,0.4399329439919465
+XGBoost + SVM + Árbol de decisión + Bayes ingenuo,4,0.43880147124141855
+LightGBM + Bosque aleatorio + Árboles extremos + Bayes ingenuo,4,0.43832578409340944
+Gradient boosting (sklearn) + XGBoost + Logística con curvas + Bayes ingenuo,4,0.43826096024873384
+Red neuronal + Árbol de decisión + Logística,3,0.43818127745328983
+Gradient boosting (sklearn) + Árbol de decisión + Vecinos + Bayes ingenuo,4,0.43786093140422017
+Gradient boosting (sklearn) + XGBoost + Red neuronal + Bayes ingenuo,4,0.4376397182358107
+Árboles extremos + Red neuronal + SVM + Logística,4,0.4375041309391856
+Logística con curvas + Red neuronal + Logística,3,0.43746402613776353
+LightGBM + Árboles extremos + SVM + Bayes ingenuo,4,0.4370224367137655
+Árboles extremos + Red neuronal + Árbol de decisión + Bayes ingenuo,4,0.4369378866843169
+Árboles extremos + SVM + Árbol de decisión + Bayes ingenuo,4,0.4365324515560851
+LightGBM + Árboles extremos + Red neuronal + Bayes ingenuo,4,0.4360099879871734
+Bosque aleatorio + Red neuronal + Vecinos + Logística,4,0.43560137796529774
+Red neuronal + Árbol de decisión + Vecinos + Logística,4,0.4349133421304594
+LightGBM + Árbol de decisión + Bayes ingenuo,3,0.4344863508159934
+LightGBM + Gradient boosting (sklearn) + XGBoost + Bayes ingenuo,4,0.4344438205389465
+Gradient boosting (sklearn) + Red neuronal + SVM + Bayes ingenuo,4,0.43437192383454876
+XGBoost + Red neuronal + Logística,3,0.4337475430190679
+Gradient boosting (sklearn) + XGBoost + SVM + Bayes ingenuo,4,0.4335522459814402
+Logística con curvas + Red neuronal + Vecinos + Logística,4,0.4335121247806585
+LightGBM + Árbol de decisión + Logística + Bayes ingenuo,4,0.4331152973981416
+Árboles extremos + SVM + Logística,3,0.43272676069560356
+Gradient boosting (sklearn) + XGBoost + Árboles extremos + Bayes ingenuo,4,0.4321447558459593
+Bosque aleatorio + Logística con curvas + Árboles extremos + Bayes ingenuo,4,0.4319464220525506
+LightGBM + Gradient boosting (sklearn) + Logística + Bayes ingenuo,4,0.4316961967440246
+LightGBM + Árbol de decisión + Vecinos + Bayes ingenuo,4,0.43118423054010735
+Red neuronal + SVM,2,0.4308579797193765
+LightGBM + XGBoost + Red neuronal + Bayes ingenuo,4,0.4300656500944555
+XGBoost + Red neuronal + Vecinos + Logística,4,0.4300616781181796
+Bosque aleatorio + Gradient boosting (sklearn) + XGBoost + Bayes ingenuo,4,0.42942001867865054
+Bosque aleatorio + Logística con curvas + SVM + Bayes ingenuo,4,0.4293184764930014
+Bosque aleatorio + Logística con curvas + Red neuronal + Bayes ingenuo,4,0.4290989136949368
+LightGBM + XGBoost + SVM + Bayes ingenuo,4,0.4288475038502737
+LightGBM + Red neuronal + SVM + Bayes ingenuo,4,0.4285285332480584
+Árboles extremos + SVM + Vecinos + Logística,4,0.4282537843667596
+Bosque aleatorio + Logística,2,0.42810219056841403
+LightGBM + XGBoost + Logística con curvas + Bayes ingenuo,4,0.42633761099667544
+Bosque aleatorio + Vecinos + Logística,3,0.4255045209160871
+Red neuronal + SVM + Árbol de decisión + Bayes ingenuo,4,0.42437156834568435
+Bosque aleatorio + Gradient boosting (sklearn) + Logística + Bayes ingenuo,4,0.4239611300900899
+LightGBM + XGBoost + Árboles extremos + Bayes ingenuo,4,0.42370353025974156
+Gradient boosting (sklearn) + Logística con curvas + Logística + Bayes ingenuo,4,0.42323725020124997
+LightGBM + Gradient boosting (sklearn) + Bayes ingenuo,3,0.42294893485668006
+Bosque aleatorio + Árboles extremos + SVM + Bayes ingenuo,4,0.4226972275145412
+Red neuronal + SVM + Vecinos,3,0.42202601251879457
+Logística con curvas + Árboles extremos + SVM + Bayes ingenuo,4,0.42174547884275804
+Bosque aleatorio + Árboles extremos + Red neuronal + Bayes ingenuo,4,0.4213772203663746
+LightGBM + Bosque aleatorio + XGBoost + Bayes ingenuo,4,0.4209364744429106
+LightGBM + Gradient boosting (sklearn) + Vecinos + Bayes ingenuo,4,0.4206008658611294
+Árbol de decisión + Vecinos,2,0.41998892043324565
+Logística con curvas + Árboles extremos + Red neuronal + Bayes ingenuo,4,0.41983601308221075
+Gradient boosting (sklearn) + Logística con curvas + Bayes ingenuo,3,0.4196404417576476
+XGBoost + Logística con curvas + Árboles extremos + Bayes ingenuo,4,0.41874070709932476
+XGBoost + Logística,2,0.4182935442830154
+Logística con curvas + Logística,2,0.4182660629179562
+Bosque aleatorio + XGBoost + Red neuronal + Bayes ingenuo,4,0.4181819012653821
+Árboles extremos + Red neuronal + Logística,3,0.41791598248759926
+Bosque aleatorio + Árbol de decisión + Logística + Bayes ingenuo,4,0.4176311662375983
+Gradient boosting (sklearn) + Árboles extremos + Logística + Bayes ingenuo,4,0.41761347061419823
+Logística con curvas + Vecinos + Logística,3,0.41734921791813806
+Gradient boosting (sklearn) + Logística con curvas + Vecinos + Bayes ingenuo,4,0.4172787234429074
+Bosque aleatorio + XGBoost + Logística con curvas + Bayes ingenuo,4,0.4172320876040811
+XGBoost + Logística con curvas + Red neuronal + Bayes ingenuo,4,0.41582040816815025
+XGBoost + Vecinos + Logística,3,0.4154884591777574
+Gradient boosting (sklearn) + SVM + Logística + Bayes ingenuo,4,0.41498747512781414
+Logística con curvas + Árbol de decisión + Bayes ingenuo,3,0.41478312125513145
+Logística con curvas + Árbol de decisión + Vecinos + Bayes ingenuo,4,0.41445742883210146
+XGBoost + Árboles extremos + Red neuronal + Bayes ingenuo,4,0.41438675033442035
+Bosque aleatorio + XGBoost + SVM + Bayes ingenuo,4,0.41413673524678785
+XGBoost + Logística con curvas + SVM + Bayes ingenuo,4,0.4138576353868477
+Bosque aleatorio + XGBoost + Árboles extremos + Bayes ingenuo,4,0.4134921482058148
+Árbol de decisión + Logística,2,0.4132499761524928
+Logística con curvas + Árbol de decisión + Logística + Bayes ingenuo,4,0.41304678394695965
+Árbol de decisión + Vecinos + Logística,3,0.41303884146405123
+XGBoost + Árboles extremos + SVM + Bayes ingenuo,4,0.4124640418109202
+Logística con curvas + Red neuronal + SVM + Bayes ingenuo,4,0.41241916266629786
+Gradient boosting (sklearn) + Árboles extremos + Bayes ingenuo,3,0.4123604287110029
+LightGBM + Bosque aleatorio + Logística + Bayes ingenuo,4,0.4123525538669438
+Bosque aleatorio + Gradient boosting (sklearn) + Bayes ingenuo,3,0.4120462681985475
+Bosque aleatorio + Red neuronal + SVM + Bayes ingenuo,4,0.4119135455863267
+Bosque aleatorio + Árbol de decisión + Bayes ingenuo,3,0.41188871515087067
+Árboles extremos + Red neuronal + Vecinos + Logística,4,0.41114114471511787
+Bosque aleatorio + Árbol de decisión + Vecinos + Bayes ingenuo,4,0.410736625696086
+Bosque aleatorio + Gradient boosting (sklearn) + Vecinos + Bayes ingenuo,4,0.4105949019392211
+Gradient boosting (sklearn) + SVM + Bayes ingenuo,3,0.4104588042850448
+Gradient boosting (sklearn) + XGBoost + Logística + Bayes ingenuo,4,0.40992210474680557
+LightGBM + Logística con curvas + Logística + Bayes ingenuo,4,0.4095498786254771
+XGBoost + Árbol de decisión + Logística + Bayes ingenuo,4,0.40943385292057655
+Gradient boosting (sklearn) + Red neuronal + Bayes ingenuo,3,0.40789622522132113
+LightGBM + Logística con curvas + Bayes ingenuo,3,0.4078131148575421
+Gradient boosting (sklearn) + Árboles extremos + Vecinos + Bayes ingenuo,4,0.40740683087647656
+Gradient boosting (sklearn) + SVM + Vecinos + Bayes ingenuo,4,0.40729293537123046
+LightGBM + Logística con curvas + Vecinos + Bayes ingenuo,4,0.40697352764329836
+Árboles extremos + Árbol de decisión + Bayes ingenuo,3,0.4065718174112107
+Gradient boosting (sklearn) + Red neuronal + Vecinos + Bayes ingenuo,4,0.4064568191684633
+Árboles extremos + Árbol de decisión + Vecinos + Bayes ingenuo,4,0.40566978797344505
+Árboles extremos + Árbol de decisión + Logística + Bayes ingenuo,4,0.40499541366048475
+LightGBM + Árboles extremos + Logística + Bayes ingenuo,4,0.4049138579792331
+LightGBM + SVM + Logística + Bayes ingenuo,4,0.40434655672187825
+XGBoost + Árbol de decisión + Bayes ingenuo,3,0.4039070107698863
+XGBoost + Red neuronal + SVM + Bayes ingenuo,4,0.40386651363483583
+LightGBM + Bosque aleatorio + Bayes ingenuo,3,0.4035062276476759
+Gradient boosting (sklearn) + Red neuronal + Logística + Bayes ingenuo,4,0.4030395929290985
+LightGBM + Árboles extremos + Bayes ingenuo,3,0.40271088244143066
+XGBoost + Árbol de decisión + Vecinos + Bayes ingenuo,4,0.4026951564729136
+LightGBM + Bosque aleatorio + Vecinos + Bayes ingenuo,4,0.40262423607737513
+LightGBM + SVM + Bayes ingenuo,3,0.40257462025970997
+LightGBM + SVM + Vecinos + Bayes ingenuo,4,0.40009206183252993
+Árboles extremos + Red neuronal + SVM + Bayes ingenuo,4,0.39965153432262407
+LightGBM + Árboles extremos + Vecinos + Bayes ingenuo,4,0.3995002379666447
+Red neuronal + SVM + Logística,3,0.3993669619493123
+LightGBM + Red neuronal + Bayes ingenuo,3,0.39856297789329054
+Red neuronal + Árbol de decisión + Bayes ingenuo,3,0.39807484982996166
+Árboles extremos + Logística,2,0.39736636872591513
+LightGBM + XGBoost + Logística + Bayes ingenuo,4,0.39735910180262374
+LightGBM + Red neuronal + Vecinos + Bayes ingenuo,4,0.3962318991391942
+SVM + Árbol de decisión + Logística + Bayes ingenuo,4,0.3959682126124624
+Bosque aleatorio + Logística con curvas + Logística + Bayes ingenuo,4,0.39522915973455663
+Red neuronal + Árbol de decisión + Vecinos + Bayes ingenuo,4,0.3950001000689747
+Red neuronal + SVM + Vecinos + Logística,4,0.39479146046012836
+SVM + Árbol de decisión + Bayes ingenuo,3,0.3946798304613321
+Gradient boosting (sklearn) + XGBoost + Bayes ingenuo,3,0.3939898693347919
+Árboles extremos + Vecinos + Logística,3,0.3939890196674603
+SVM + Árbol de decisión + Vecinos + Bayes ingenuo,4,0.3933334993737754
+Bosque aleatorio + Logística con curvas + Bayes ingenuo,3,0.3933025113040014
+Bosque aleatorio + Logística con curvas + Vecinos + Bayes ingenuo,4,0.3931970135373777
+Gradient boosting (sklearn) + XGBoost + Vecinos + Bayes ingenuo,4,0.39294898705031456
+LightGBM + Red neuronal + Logística + Bayes ingenuo,4,0.3896558390112793
+Logística con curvas + Árboles extremos + Bayes ingenuo,3,0.38945081465431436
+Bosque aleatorio + Árboles extremos + Logística + Bayes ingenuo,4,0.38944163801000975
+Logística con curvas + Árboles extremos + Vecinos + Bayes ingenuo,4,0.38882232348998413
+Red neuronal + Vecinos,2,0.3872370449295672
+Bosque aleatorio + Árboles extremos + Bayes ingenuo,3,0.3869880314306417
+Bosque aleatorio + Árboles extremos + Vecinos + Bayes ingenuo,4,0.38688300900449624
+Bosque aleatorio + XGBoost + Logística + Bayes ingenuo,4,0.3866290830720179
+Logística con curvas + Árboles extremos + Logística + Bayes ingenuo,4,0.38481423624468847
+Red neuronal + Árbol de decisión + Logística + Bayes ingenuo,4,0.38478280928489283
+Bosque aleatorio + SVM + Logística + Bayes ingenuo,4,0.3846421831321786
+Bosque aleatorio + SVM + Bayes ingenuo,3,0.38335890362925734
+Bosque aleatorio + Red neuronal + Bayes ingenuo,3,0.3830018232173408
+XGBoost + Logística con curvas + Logística + Bayes ingenuo,4,0.38294235095622986
+LightGBM + XGBoost + Bayes ingenuo,3,0.38273726411028347
+LightGBM + XGBoost + Vecinos + Bayes ingenuo,4,0.38263040880962457
+Logística con curvas + SVM + Bayes ingenuo,3,0.38247622148294397
+XGBoost + Árboles extremos + Logística + Bayes ingenuo,4,0.38086313140450145
+Bosque aleatorio + Red neuronal + Vecinos + Bayes ingenuo,4,0.38016061282041613
+Bosque aleatorio + SVM + Vecinos + Bayes ingenuo,4,0.38009770531033515
+Logística con curvas + SVM + Logística + Bayes ingenuo,4,0.38006234400780614
+Logística con curvas + SVM + Vecinos + Bayes ingenuo,4,0.3790718013555765
+Logística con curvas + Red neuronal + Bayes ingenuo,3,0.3781272831684345
+SVM + Vecinos,2,0.3775529903916617
+XGBoost + SVM + Logística + Bayes ingenuo,4,0.3760247349245502
+Logística con curvas + Red neuronal + Vecinos + Bayes ingenuo,4,0.3757746869605559
+Bosque aleatorio + Red neuronal + Logística + Bayes ingenuo,4,0.3745257922128654
+XGBoost + Árboles extremos + Vecinos + Bayes ingenuo,4,0.37407619449781615
+XGBoost + Logística con curvas + Vecinos + Bayes ingenuo,4,0.3724759081105802
+XGBoost + Red neuronal + Bayes ingenuo,3,0.3724137363371218
+XGBoost + Árboles extremos + Bayes ingenuo,3,0.37218380643380383
+XGBoost + Logística con curvas + Bayes ingenuo,3,0.37176247939769275
+Árboles extremos + SVM + Bayes ingenuo,3,0.37136017261351
+Árboles extremos + SVM + Logística + Bayes ingenuo,4,0.37126953159109183
+Bosque aleatorio + XGBoost + Vecinos + Bayes ingenuo,4,0.37095072601519896
+XGBoost + Red neuronal + Vecinos + Bayes ingenuo,4,0.3702615857912265
+Árboles extremos + SVM + Vecinos + Bayes ingenuo,4,0.3702381925622024
+Gradient boosting (sklearn) + Logística + Bayes ingenuo,3,0.36947548909798134
+Gradient boosting (sklearn) + Vecinos + Logística + Bayes ingenuo,4,0.3688989175509711
+Bosque aleatorio + XGBoost + Bayes ingenuo,3,0.36870021517430224
+Árboles extremos + Red neuronal + Bayes ingenuo,3,0.36854249518214643
+XGBoost + SVM + Bayes ingenuo,3,0.36844523581209154
+SVM + Logística,2,0.3678912124630138
+XGBoost + SVM + Vecinos + Bayes ingenuo,4,0.36719275983210276
+SVM + Vecinos + Logística,3,0.3666100024681585
+XGBoost + Red neuronal + Logística + Bayes ingenuo,4,0.36624197724963375
+Árboles extremos + Red neuronal + Vecinos + Bayes ingenuo,4,0.365993977693374
+Logística con curvas + Red neuronal + Logística + Bayes ingenuo,4,0.36546888169312103
+Árboles extremos + Red neuronal + Logística + Bayes ingenuo,4,0.35881294099810745
+Red neuronal + SVM + Bayes ingenuo,3,0.3558568543001667
+LightGBM + Vecinos + Logística + Bayes ingenuo,4,0.3537625038157176
+Gradient boosting (sklearn) + Bayes ingenuo,2,0.35338079790528654
+Red neuronal + SVM + Vecinos + Bayes ingenuo,4,0.3532929972480427
+LightGBM + Logística + Bayes ingenuo,3,0.35219767604613705
+Red neuronal + SVM + Logística + Bayes ingenuo,4,0.3515671761702389
+Árbol de decisión + Vecinos + Logística + Bayes ingenuo,4,0.35134375870623996
+Gradient boosting (sklearn) + Vecinos + Bayes ingenuo,3,0.35130967149864595
+Árbol de decisión + Logística + Bayes ingenuo,3,0.3503971434981153
+Red neuronal + Logística,2,0.34963797148115233
+Red neuronal + Vecinos + Logística,3,0.349173196238783
+LightGBM + Bayes ingenuo,2,0.34370075861380206
+LightGBM + Vecinos + Bayes ingenuo,3,0.34261298188497186
+Árbol de decisión + Vecinos + Bayes ingenuo,3,0.3379753701698086
+Árbol de decisión + Bayes ingenuo,2,0.33605677066967976
+Bosque aleatorio + Vecinos + Logística + Bayes ingenuo,4,0.33480343897537057
+Bosque aleatorio + Logística + Bayes ingenuo,3,0.3324289439439994
+Bosque aleatorio + Vecinos + Bayes ingenuo,3,0.3319709640675825
+Bosque aleatorio + Bayes ingenuo,2,0.32839665416709274
+Logística con curvas + Vecinos + Bayes ingenuo,3,0.32823344969558155
+Logística con curvas + Bayes ingenuo,2,0.32738639354946875
+Logística con curvas + Vecinos + Logística + Bayes ingenuo,4,0.3243380352348818
+XGBoost + Vecinos + Logística + Bayes ingenuo,4,0.32425712346179825
+Logística con curvas + Logística + Bayes ingenuo,3,0.32263446013849406
+Árboles extremos + Vecinos + Logística + Bayes ingenuo,4,0.3204328311645128
+XGBoost + Logística + Bayes ingenuo,3,0.3201377475222208
+Árboles extremos + Logística + Bayes ingenuo,3,0.3179832834433612
+Árboles extremos + Bayes ingenuo,2,0.3175347538354093
+Árboles extremos + Vecinos + Bayes ingenuo,3,0.3171186216828835
+SVM + Vecinos + Logística + Bayes ingenuo,4,0.3102571014641146
+SVM + Logística + Bayes ingenuo,3,0.30920445631829757
+XGBoost + Vecinos + Bayes ingenuo,3,0.3036910463720315
+XGBoost + Bayes ingenuo,2,0.29869933576570246
+Red neuronal + Vecinos + Logística + Bayes ingenuo,4,0.2966839256008857
+Red neuronal + Logística + Bayes ingenuo,3,0.2954628240328624
+Red neuronal + Bayes ingenuo,2,0.2937226237475143
+Red neuronal + Vecinos + Bayes ingenuo,3,0.29356750838960505
+SVM + Vecinos + Bayes ingenuo,3,0.28653642072403446
+SVM + Bayes ingenuo,2,0.2836038525584439
+Vecinos + Logística,2,0.2650025114623267
+Vecinos + Logística + Bayes ingenuo,3,0.2233314037842037
+Logística + Bayes ingenuo,2,0.21237729551474946
+Vecinos + Bayes ingenuo,2,0.16856113809174447

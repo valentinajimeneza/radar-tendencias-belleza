@@ -1,0 +1,61 @@
+{
+ "fecha": "2026-11-04 12:30",
+ "regla": "Mayor AP en la confirmacion (semillas 20-23, 5x4 agrupado por creadora); si otro candidato nuevo esta a menos de 0,005 y tiene menos miembros, gana el mas simple. Decidido sin mirar las semanas del 2 al 20-oct.",
+ "elegido": "Comité: LightGBM + Gradient boosting (sklearn) + Logística con curvas + Árbol de decisión",
+ "ap_confirmacion": 0.5858126390944245,
+ "spec": [
+  [
+   "LightGBM",
+   {
+    "n": 706,
+    "lr": 0.01075819486393757,
+    "num_leaves": 12,
+    "min_child_samples": 11,
+    "subsample": 0.9059174361719371,
+    "colsample": 0.8725160390626474,
+    "reg_lambda": 13.976312779508632,
+    "reg_alpha": 0.0021789465923019507,
+    "spw": 12.758680104864656
+   },
+   "contenido"
+  ],
+  [
+   "Gradient boosting (sklearn)",
+   {
+    "lr": 0.009384343798463127,
+    "max_iter": 796,
+    "max_leaf_nodes": 12,
+    "min_samples_leaf": 17,
+    "l2": 0.15329951425297159,
+    "balanced": true
+   },
+   "contenido"
+  ],
+  [
+   "Logística con curvas",
+   {
+    "C": 0.766322649438081,
+    "n_knots": 10,
+    "degree": 3,
+    "balanced": false
+   },
+   "contenido"
+  ],
+  [
+   "Árbol de decisión",
+   {
+    "max_depth": 9,
+    "min_samples_leaf": 12,
+    "balanced": false
+   },
+   "contenido"
+  ]
+ ],
+ "comite_17oct_ap_confirmacion": 0.5576860771671004,
+ "datos": {
+  "videos": 2746,
+  "tendencias": 140,
+  "creadoras": 270
+ },
+ "minutos": 35.0
+}

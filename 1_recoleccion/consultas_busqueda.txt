@@ -1,0 +1,42 @@
+# BUSQUEDAS PARA DESCUBRIR CREADORES COLOMBIANOS DE BELLEZA
+#
+# Una busqueda por linea. Las lineas que empiezan con # no se usan.
+# Cada dia se corren 8, rotando: en tres dias se recorre toda la lista.
+# Cada busqueda gasta el 1 % de la cuota diaria, asi que conviene que sean
+# especificas de Colombia: ciudades, marcas, tiendas o creadores de aqui.
+# Las genericas ("tutorial maquillaje") traen sobre todo creadores de otros paises.
+#
+# Para ver cuales rinden: python rendimiento_busquedas.py
+# (dice cuantos creadores colombianos nuevos trajo cada una).
+#
+# Valen: agrega aqui marcas, tiendas, salones o creadores que conozcas.
+
+# --- Ciudades ---
+maquillaje colombia
+skincare colombia
+maquillaje medellin
+maquillaje bogota
+maquillaje barranquilla
+belleza cali
+peluqueria bogota
+unas medellin
+
+# --- Colombia en general ---
+productos de belleza colombianos
+skincare economico colombia
+
+# --- Marcas colombianas o muy presentes aqui ---
+vogue cosmeticos
+samy cosmeticos
+atenea maquillaje
+esika maquillaje
+yanbal colombia
+masglo esmaltes
+savital shampoo
+konzil cabello
+
+# --- Tiendas ---
+dollarcity maquillaje
+d1 skincare
+farmatodo skincare
+cruz verde skincare

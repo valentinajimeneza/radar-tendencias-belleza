@@ -1,0 +1,30 @@
+# Entorno del trabajo de grado - Micro-tendencias de belleza en Colombia
+# Versiones fijadas para que el entorno sea reproducible durante todo el proyecto
+# (agosto a noviembre de 2026). Instalar con:
+#
+#   .venv\Scripts\python.exe -m pip install -r requirements.txt
+
+# --- Acceso a la YouTube Data API v3 ---
+google-api-python-client==2.199.0
+
+# --- Manejo de datos y graficas ---
+pandas==2.3.3
+matplotlib==3.10.9
+
+# --- Notebook ---
+jupyterlab==4.6.3
+ipykernel==7.3.0
+
+# --- Credenciales fuera del codigo (archivo .env) ---
+python-dotenv==1.2.3
+
+# --- Modelado (agregado el 17-oct-2026; no cambia las versiones de arriba) ---
+scikit-learn==1.7.2
+scipy==1.15.3
+lightgbm==4.7.0
+xgboost==3.2.0
+optuna==5.0.0
+imbalanced-learn==0.14.2
+
+# --- Hoja de etiquetado manual en Excel (agregado el 10-nov-2026) ---
+openpyxl==3.1.5
